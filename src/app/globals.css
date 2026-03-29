@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-inter);
+
+  --color-brand-black: #1D1D1B;
+  --color-brand-gray: #E9E8E7;
+  --color-brand-gold: #C9A96E;
+  --color-brand-white: #FFFFFF;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #1D1D1B;
+  --card: #FFFFFF;
+  --card-foreground: #1D1D1B;
+  --primary: #1D1D1B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F5F4F3;
+  --secondary-foreground: #1D1D1B;
+  --muted: #E9E8E7;
+  --muted-foreground: #6B6B69;
+  --accent: #C9A96E;
+  --accent-foreground: #FFFFFF;
+  --destructive: #ef4444;
+  --border: #E9E8E7;
+  --input: transparent;
+  --ring: #C9A96E;
+  --radius: 0rem;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-8px); }
+}
+.animate-float { animation: float 4s ease-in-out infinite; }
+
+/* Scoped to frontend only — ne pas appliquer au panel Payload */
+@layer base {
+  .frontend-root * { @apply border-border; }
+  .frontend-root { @apply bg-background text-foreground; }
+}

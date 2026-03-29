@@ -1,0 +1,14 @@
+/* Les styles admin sont injectés via les composants React (AfterNavLinks + BeforeLogin) */
+/* Ce fichier est intentionnellement minimal pour éviter les conflits Next.js/Payload */
+
+:root {
+  --color-blue-450: #C9A96E;
+  --color-blue-500: #ba9a5e;
+  --color-blue-400: #d4b16e;
+  --color-blue-300: #e2c98a;
+  --color-blue-600: #997c41;
+  --color-blue-100: #faf4e5;
+  --color-blue-50:  #fdfaf4;
+  --color-success-450: #C9A96E;
+  --color-success-500: #ba9a5e;
+}
